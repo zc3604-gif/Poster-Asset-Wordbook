@@ -1,0 +1,240 @@
+html,
+body {
+  margin: 0;
+  background: #f4f1ea;
+  color: #1c1a17;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 48px 240px 80px 20px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 32px;
+  font-weight: normal;
+}
+
+.note {
+  margin: 0 0 24px;
+  color: #5c564c;
+}
+
+input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #c9c2b4;
+  border-radius: 8px;
+  background: #fffdf8;
+  font: 18px/1.4 Georgia, "Times New Roman", serif;
+}
+
+button {
+  margin-top: 12px;
+  padding: 8px 18px;
+  border: 0;
+  border-radius: 999px;
+  background: #1c1a17;
+  color: #fffdf8;
+  font: 15px/1.2 system-ui, sans-serif;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+.reply {
+  margin-top: 28px;
+  min-height: 80px;
+}
+
+.placeholder {
+  margin: 0;
+  color: #5c564c;
+  font-size: 18px;
+}
+
+.reply ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 20px;
+}
+
+.reply li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0;
+  padding: 8px 0;
+  border-bottom: 1px solid #e4ddd0;
+  font-size: 18px;
+}
+
+button.star,
+button.remove {
+  margin: 0;
+  padding: 0 4px;
+  border-radius: 0;
+  background: transparent;
+  color: #1c1a17;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.saved-box {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  width: 200px;
+  max-height: calc(100vh - 32px);
+  overflow: auto;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  background: #fffdf8;
+  border: 1px solid #c9c2b4;
+}
+
+.saved-box h2 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: normal;
+}
+
+.saved-box ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.saved-box li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0;
+  padding: 4px 0;
+  font-size: 15px;
+}
+
+.saved-box .empty {
+  color: #5c564c;
+}
+
+.wordbook-note {
+  margin: 0 0 10px;
+  color: #5c564c;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.wordbook-add {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.wordbook-add input {
+  padding: 7px 9px;
+  font-size: 14px;
+}
+
+.wordbook-add button {
+  margin-top: 0;
+  padding: 7px 12px;
+  flex-shrink: 0;
+}
+
+.wordbook-io {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.wordbook-io button {
+  margin-top: 0;
+  padding: 5px 10px;
+  background: transparent;
+  color: #1c1a17;
+  border: 1px solid #c9c2b4;
+  font-size: 13px;
+}
+
+.wordbook-io input[type="file"] {
+  width: 92px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-size: 12px;
+}
+
+.wordbook-list {
+  max-height: calc(100vh - 260px);
+}
+
+.wordbook-entry {
+  display: block !important;
+  border-bottom: 1px solid #e4ddd0;
+  padding: 6px 0;
+}
+
+.wordbook-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.wordbook-word {
+  font-size: 15px;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.wordbook-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 5px;
+}
+
+.link-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px 4px 2px 7px;
+  border: 1px solid #c9c2b4;
+  border-radius: 999px;
+  background: #f4f1ea;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+button.link-remove {
+  padding: 0 2px;
+  font-size: 13px;
+}
+
+.link-input {
+  margin-top: 5px;
+  padding: 5px 8px !important;
+  font-size: 13px !important;
+}
+
+.priority-heading {
+  margin: 0 0 4px;
+  font-size: 16px;
+  font-weight: normal;
+  color: #5c564c;
+}
